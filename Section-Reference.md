@@ -143,3 +143,40 @@ Accepted values: Float
 
 Specifies how many seconds should pass after a call before Sean can shout again.
 
+## Seen subcontexts on map
+A list of chapter checkboxes. Having a value set to True causes three exclamation marks to appear near the chapter's name on the map.
+
+## Tutorial status
+Indicates the completion(?) of inventory page tutorials. Doesn't seem to affect gameplay in any way.
+
+## Episode completion
+Indicates the completion of the game's episodes. This is purely for statistics and does not affect gameplay.
+
+## Captain Spirit import
+**Added in: ** Episode 2 version
+
+Contains metadata about the imported save from Captain Spirit.
+
+### Save time
+**Accepted values:** A date and time from January 1, 1753 to December 31, 9998.
+
+The timestamp of the Captain Spirit save. I haven't found if this is displayed anywhere in the game.
+
+### Last asked popup time
+**Accepted values:** A date and time from January 1, 1753 to December 31, 9998.
+
+The function of this is unknown. Every save I have come across so far contains the date 01.01.01 which is out of C#'s accepted dates. So I've disabled it. Please message me if it's not greyed out in your save.
+
+#Inventory
+The Inventory tab contains info about the player's (and since LIS2 E2 also Daniel's) inventory items. A character's inventory is divided into three sections:
+
+* **Inventory** - The "instant inventory" accessible by pressing **I** on PC.
+* **Backpack** - The contents of the backpack, accessed by pressing Tab.
+* **Pockets** - The contents of the framed section in the backpack.
+
+The inventory tables in the editor have the following columns:
+
+* **Name** - The internal name of the item. Not editable.
+* **Active** - A boolean indicating whether the info about the item is _present in the save file_ or not. Similar columns also exist in other tables. This was done to allow adding and removing info that was not originally in the file.
+* **Quantity** - The quantity of the item. It is not displayed in any way in the interface, probably because all items so far have had a quantity of 1.
+* **Is new** - A boolean indicating whether an item has been inspected. The value of False causes three exclamation marks to appear near the item.
