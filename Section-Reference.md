@@ -64,26 +64,32 @@ This sections contains values for the player's position in the world and also so
 
 ### Rotation
 **Accepted values:** Float
+
 The X, Y and Z rotation of the player's spawn point.
 
 ### Translation
 **Accepted values:** Float
+
 The X, Y and Z coordinates of the player's spawn point.
 
 ### Scale
 **Accepted values:** Float
+
 The X, Y and Z scale of the player (maybe?)
 
 ### Displacement mode
 **Accepted values:** String (combobox)
+
 Supposedly affects the algorithm which transcribes the stored coordinates into real ones. So far not confirmed to be affecting anything.
 
 ### Diary locked
 Accepted values: Boolean (yes/no)
+
 Disables the Tab key. The only thing in this section that makes any difference.
 
 ### Inner voice paused
 Accepted values: Boolean (yes/no)
+
 Supposedly disables/pauses Sean's inner thoughts.
 
 ### Distance cues paused
@@ -103,26 +109,32 @@ Contains info about Daniel's position in the world, and some parameters of his A
 
 ### Rotation
 **Accepted values:** Float
+
 The X, Y and Z rotation of Daniel's spawn point.
 
 ### Translation
 **Accepted values:** Float
+
 The X, Y and Z coordinates of Daniel's spawn point. Unlike the player, this time the coordinates actually work.
 
 ### Scale
 **Accepted values:** Float
+
 The X, Y and Z scale of Daniel's model (maybe?)
 
 ### AI State
 **Accepted values:** String (combobox)
+
 The state of Daniel's AI relative to his current companion. The amount of spotted difference between the values is too little to be considered significant.
 
 ### Point of interest
 **Accepted values:** String (combobox)
+
 The object on the map which Daniel is currently trying to approach. It is possible that this is used just as a reference.
 
 ### AI Preset
 **Accepted values:** String (combobox)
+
 Mostly affects the distance between Daniel and his companion. Could just be used as a reference.
 
 ## AI Calling
@@ -167,7 +179,7 @@ The timestamp of the Captain Spirit save. I haven't found if this is displayed a
 
 The function of this is unknown. Every save I have come across so far contains the date 01.01.01 which is out of C#'s accepted dates. So I've disabled it. Please message me if it's not greyed out in your save.
 
-#Inventory
+# Inventory
 The Inventory tab contains info about the player's (and since LIS2 E2 also Daniel's) inventory items. A character's inventory is divided into three sections:
 
 * **Inventory** - The "instant inventory" accessible by pressing **I** on PC.
